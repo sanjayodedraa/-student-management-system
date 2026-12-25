@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+    min-height: 80vh;
+}
+
+.navbar {
+    background-color: #000080;
+}
+
+
+.navbar-brand {
+    font-size: 28px;
+    color: rgb(255, 255, 255);
+    transition: color 0.2s ease;
+}
+
+.navbar-brand:hover {
+    color: yellow;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover {
+    color: yellow;
+}
+
+.btn {
+    padding: 10px 150px;
+    background-color: #000080;
+    color: white;
+    border: none;
+    box-shadow: 3px 3px #ffffff;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #02022b;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Hero Section */
+
+.hero {
+
+    background: linear-gradient(135deg, #a5d7f6, #354163);
+
+    color: white;
+
+}
+
+.hero-title {
+
+    font-size: 60px;
+
+}
+
+.hero-title:hover {
+
+    color: #000080;
+    transition: color 0.5s ease;
+    transform: scale(1.05);
+    transition: transform 0.5s ease;
+}
+
+.hero-text {
+
+    font-size: 20px;
+
+    opacity: 0.9;
+
+}
+
+.hero-image {
+
+    border-radius: 20px;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .3);
+
+    transition: .5s;
+
+}
+
+.hero-image:hover {
+
+    transform: scale(1.05);
+
+}
+
+/* Features */
+
+.feature-card {
+
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+    cursor: pointer;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+
+}
+
+.feature-card:hover {
+
+    /* transform: translateY(-10px); */
+    transform: rotateY(30deg);
+    background-color: #000080;
+    color: white;
+}
+.feature-icon {
+
+    font-size: 60px;
+    color: #2563eb;
+
+}
+.feature-card:hover .feature-icon {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
